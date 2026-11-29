@@ -4,6 +4,7 @@ Premium chocolate storefront for **Dolce Cacao**, by Palak Chhabhaiya.
 
 ## Stack
 - Next.js 15 / React 19
+- Three.js for the interactive WebGL chocolate hero
 - Supabase for enquiry persistence and planned customer data
 - Razorpay for planned online payments
 - Resend for planned order and enquiry email notifications
@@ -14,9 +15,9 @@ Premium chocolate storefront for **Dolce Cacao**, by Palak Chhabhaiya.
 3. Copy `.env.example` to `.env.local` and configure server-side credentials.
 4. Run `npm run dev`.
 
-## Current build
-The first storefront release includes a responsive chocolate collection, animated 3D-style hero artwork, scroll-friendly story sections, product cards, cart interaction and a server-side enquiry endpoint.
+## Current storefront
+The deployed storefront includes a responsive chocolate collection, interactive Three.js 3D chocolate hero, pointer-responsive motion, scroll-triggered reveal transitions, product cards, cart interaction and a server-side enquiry endpoint.
 
-Customer sign-in, saved addresses, order history and tracking, owner dashboard, coupon management, verified Razorpay checkout and owner email delivery are still pending implementation and end-to-end testing. Do not accept live payments until those flows and the production credentials have been verified.
+Customer sign-in, saved addresses, order history and tracking, owner dashboard, coupon management, verified Razorpay checkout and owner email delivery remain pending implementation and end-to-end testing. Do not accept live payments until those flows and production credentials have been verified.
 
 Never commit Supabase service-role keys, Razorpay secrets or email provider API keys. Add them only as server-side deployment environment variables.
