@@ -20,8 +20,11 @@ export default function AdminPage(){
    supabase.from("products").select("*").order("created_at",{ascending:false}),
    supabase.from("orders").select("*").order("created_at",{ascending:false}).limit(100),
    supabase.from("customer_enquiries").select("*").order("created_at",{ascending:false}).limit(100),
-   supabase.from("customers").select("id",{count:"exact",head:true})
- ]);for(const x of [p,o,e,c])if(x.error)throw x.error;setProducts(p.data||[]);setOrders(o.data||[]);setEnquiries(e.data||[]);setCustomers(c.count||0);setCustomerRows(cu.data||[]);setCustomerAddresses(ad.data||[]);setCoupons(cp.data||[]);
+   supabase.from("customers").select("id",{count:"exact",head:true}),
+   supabase.from("customers").select("id,full_name,email,phone,created_at").order("created_at",{ascending:false}).limit(200),
+   supabase.from("customer_addresses").select("*").order("is_default",{ascending:false}),
+   supabase.from("coupons").select("*").order("created_at",{ascending:false})
+ ]);for(const x of [p,o,e,c,cu,ad,cp])if(x.error)throw x.error;setProducts(p.data||[]);setOrders(o.data||[]);setEnquiries(e.data||[]);setCustomers(c.count||0);setCustomerRows(cu.data||[]);setCustomerAddresses(ad.data||[]);setCoupons(cp.data||[]);
    const ids=(o.data||[]).map(x=>x.id);if(ids.length){const{data,error}=await supabase.from("order_items").select("*").in("order_id",ids);if(error)throw error;const grouped={};(data||[]).forEach(x=>(grouped[x.order_id]??=[]).push(x));setItems(grouped)}else setItems({});
  }catch(err){setNotice(err.message||"Could not load admin data.")}finally{setBusy(false)}},[]);
  useEffect(()=>{if(owner)load()},[owner,load]);
