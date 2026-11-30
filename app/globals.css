@@ -16,3 +16,5 @@
 @media(max-width:520px){.admin-top{height:72px;padding:0 16px}.admin-brand{font-size:18px}.admin-top-actions{gap:9px}.admin-top-actions>a{font-size:8px}.admin-top-actions button{font-size:8px;padding:9px}.admin-login{margin:35px auto;padding:27px 22px}.admin-login h1{font-size:34px}.admin-heading{align-items:flex-start}.admin-heading h1{font-size:34px}.admin-stats{gap:8px}.admin-stats article{padding:14px}.admin-stats b{font-size:30px}.admin-card{padding:16px}.admin-product-form{grid-template-columns:1fr}.admin-product-form .wide{grid-column:auto}.admin-order-foot{align-items:flex-start;flex-direction:column}.admin-row-actions{gap:8px}}
 
 .product-image{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s;mix-blend-mode:multiply}.product:hover .product-image{transform:scale(1.06)}
+
+.admin-product-form select{display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #e2d4c7;background:#fff;font-size:11px;color:#2b1913}.admin-address-detail{background:#f7f0e8;padding:12px;margin:10px 0!important;font-size:10px!important;line-height:1.8!important;color:#7c6454!important}.admin-address-detail b{font-size:10px}
