@@ -3,7 +3,7 @@ import {useCallback,useEffect,useState} from "react";
 import Link from "next/link";
 import {createClient} from "@supabase/supabase-js";
 
-const OWNER_EMAIL="chhabhaiyapalak@gmail.com";
+const OWNER_EMAIL="dhirajvar3123@gmail.com";
 const supabase=createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
 const STATUSES=["order_placed","processing","shipped","out_for_delivery","delivered","cancelled"];
 const blankProduct={name:"",slug:"",category:"Chocolate",description:"",price_inr:"",compare_at_price_inr:"",image_url:"",stock_quantity:"0",is_active:true,is_featured:false};
